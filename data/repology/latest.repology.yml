@@ -1,3 +1,25 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: fnm
+  binname: fnm
+  visiblename: fnm
+  version: 1.39.0
+  origversion: 1.39.0-1
+  status: newest
+  summary: Fast and simple Node.js version manager, built with Rust
+  licenses:
+    - GPL-3.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: fnm
+  binname: fnm
+  visiblename: fnm
+  version: 1.39.0
+  origversion: 1.39.0-1
+  status: newest
+  summary: Fast and simple Node.js version manager, built with Rust
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_stable_24_05
   srcname: fnm
   visiblename: fnm
@@ -13,28 +35,6 @@
   srcname: fnm
   visiblename: fnm
   version: 1.37.2
-  origversion: null
-  status: outdated
-  summary: Fast and simple Node.js version manager
-  maintainers:
-    - hi@xuann.wang
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: fnm
-  visiblename: fnm
-  version: 1.38.1
-  origversion: null
-  status: outdated
-  summary: Fast and simple Node.js version manager
-  maintainers:
-    - hi@xuann.wang
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: fnm
-  visiblename: fnm
-  version: 1.38.1
   origversion: null
   status: outdated
   summary: Fast and simple Node.js version manager
@@ -232,29 +232,40 @@
   summary: Fast and simple Node.js version manager, built with Rust
   licenses:
     - GPL-3.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
+- repo: nix_stable_25_05
   srcname: fnm
-  binname: fnm
   visiblename: fnm
-  version: 1.39.0
-  origversion: 1.39.0-1
-  status: newest
-  summary: Fast and simple Node.js version manager, built with Rust
+  version: 1.38.1
+  origversion: null
+  status: outdated
+  summary: Fast and simple Node.js version manager
+  maintainers:
+    - hi@xuann.wang
   licenses:
-    - GPL-3.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
+    - GPL-3.0-only
+- repo: nix_stable_25_11
   srcname: fnm
-  binname: fnm
   visiblename: fnm
-  version: 1.39.0
-  origversion: 1.39.0-1
-  status: newest
-  summary: Fast and simple Node.js version manager, built with Rust
+  version: 1.38.1
+  origversion: null
+  status: outdated
+  summary: Fast and simple Node.js version manager
+  maintainers:
+    - hi@xuann.wang
   licenses:
-    - GPL-3.0-or-later
+    - GPL-3.0-only
 - repo: nix_stable_26_05
+  srcname: fnm
+  visiblename: fnm
+  version: 1.39.0
+  origversion: null
+  status: newest
+  summary: Fast and simple Node.js version manager
+  maintainers:
+    - hi@xuann.wang
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_26_11
   srcname: fnm
   visiblename: fnm
   version: 1.39.0
@@ -295,17 +306,6 @@
     - GPL-3.0-only
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: fnm
-  binname: fnm
-  visiblename: fnm
-  version: 1.39.0
-  origversion: 1.39.0-1
-  status: newest
-  summary: Fast and simple Node.js version manager, built with Rust
-  licenses:
-    - GPL-3.0-or-later
 - repo: scoop
   subrepo: main
   binname: fnm
