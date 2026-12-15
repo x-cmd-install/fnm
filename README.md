@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,643 · **Forks**: 684 · **Open issues**: 728 · **Contributors**: 104
+- **Stars**: 27,647 · **Forks**: 684 · **Open issues**: 728 · **Contributors**: 104
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 7 | 0 | 6 | 0 |
-| last60d | 2026-10-15 | 0 | 1 | 13 | 0 | 10 | 1 |
-| 90d | 2026-09-15 | 0 | 1 | 17 | 1 | 14 | 1 |
-| last180d | 2026-06-17 | 0 | 2 | 24 | 2 | 28 | 2 |
-| 360d | 2025-12-19 | 1 | 10 | 40 | 14 | 50 | 12 |
-| last720d | 2024-12-24 | 1 | 20 | 63 | 59 | 81 | 24 |
+| 30d | 2026-11-15 | 0 | 0 | 7 | 0 | 6 | 0 |
+| last60d | 2026-10-16 | 0 | 1 | 13 | 0 | 10 | 1 |
+| 90d | 2026-09-16 | 0 | 1 | 16 | 1 | 13 | 1 |
+| last180d | 2026-06-18 | 0 | 2 | 24 | 2 | 28 | 2 |
+| 360d | 2025-12-20 | 1 | 10 | 40 | 14 | 50 | 12 |
+| last720d | 2024-12-25 | 1 | 19 | 61 | 58 | 81 | 24 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for fnm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:21:39Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:34:53Z._
