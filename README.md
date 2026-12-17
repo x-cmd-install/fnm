@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,655 · **Forks**: 684 · **Open issues**: 728 · **Contributors**: 104
+- **Stars**: 27,655 · **Forks**: 685 · **Open issues**: 728 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 638 · **Open PRs**: 83 · **Closed issues**: 545 · **Open issues**: 183 · **Commits**: 739
+- **Releases**: 70 · **Merged PRs**: 638 · **Open PRs**: 84 · **Closed issues**: 545 · **Open issues**: 183 · **Commits**: 739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 7 | 0 | 6 | 0 |
-| last60d | 2026-10-17 | 0 | 1 | 13 | 0 | 10 | 1 |
-| 90d | 2026-09-17 | 0 | 1 | 16 | 1 | 13 | 1 |
-| last180d | 2026-06-19 | 0 | 2 | 24 | 2 | 28 | 2 |
-| 360d | 2025-12-21 | 1 | 10 | 40 | 14 | 50 | 12 |
-| last720d | 2024-12-26 | 1 | 19 | 61 | 56 | 81 | 20 |
+| 30d | 2026-11-17 | 0 | 0 | 8 | 0 | 6 | 0 |
+| last60d | 2026-10-18 | 0 | 1 | 14 | 0 | 10 | 1 |
+| 90d | 2026-09-18 | 0 | 1 | 16 | 1 | 13 | 1 |
+| last180d | 2026-06-20 | 0 | 2 | 24 | 2 | 26 | 2 |
+| 360d | 2025-12-22 | 1 | 10 | 41 | 14 | 50 | 12 |
+| last720d | 2024-12-27 | 1 | 19 | 62 | 56 | 81 | 20 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for fnm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:18:01Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:28:55Z._
